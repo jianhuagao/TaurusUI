@@ -8,7 +8,7 @@ Free open-source Tailwind CSS component library — copy, paste, and ship.
 https://taurusUI.vercel.app
 
 🌐 **主页 (中文)**  
-https://taurus.jhub.space
+https://taurus.989842.xyz
 
 ---
 
