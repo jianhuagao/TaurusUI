@@ -28,7 +28,7 @@ export default memo(function Footer() {
                 Browse Docs
               </Link>
               <a
-                href="https://play.jhub.space"
+                href="https://play.989842.xyz"
                 target="_blank"
                 className="rounded-lg border border-black/15 bg-white/70 px-3.5 py-2 text-sm text-black/75 transition hover:border-black/25 hover:bg-white dark:border-white/20 dark:bg-white/5 dark:text-white/75 dark:hover:border-white/30 dark:hover:bg-white/10"
               >
@@ -46,7 +46,7 @@ export default memo(function Footer() {
                 <Link href="/docs/comp" className="block hover:underline">
                   Components
                 </Link>
-                <a href="https://libran.jhub.space" target="_blank" className="block hover:underline">
+                <a href="https://libran.989842.xyz" target="_blank" className="block hover:underline">
                   Template
                 </a>
               </div>
