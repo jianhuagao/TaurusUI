@@ -183,7 +183,7 @@ export default async function Home() {
                         Browse Components
                       </Link>
                       <a
-                        href="https://play.jhub.space"
+                        href="https://play.989842.xyz"
                         target="_blank"
                         className="rounded-lg border border-black/10 bg-white px-2.5 py-1.5 text-[11px] text-black/75 transition hover:border-black/20 hover:bg-black/5 dark:border-white/15 dark:bg-white/5 dark:text-white/75 dark:hover:border-white/30 dark:hover:bg-white/10"
                       >
@@ -264,7 +264,7 @@ export default async function Home() {
                   <div className="flex flex-wrap gap-3">
                     <Link
                       target="_blank"
-                      href="https://libran.jhub.space"
+                      href="https://libran.989842.xyz"
                       className="inline-flex items-center justify-center rounded-xl bg-black px-5 py-2.5 text-sm font-medium text-white transition hover:bg-black/80 dark:bg-white dark:text-black dark:hover:bg-white/85"
                     >
                       Open Libran

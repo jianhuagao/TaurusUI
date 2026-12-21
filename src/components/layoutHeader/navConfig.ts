@@ -16,7 +16,7 @@ export const headerNavItems: HeaderNavItem[] = [
   },
   {
     label: 'Template',
-    href: 'https://libran.jhub.space',
+    href: 'https://libran.989842.xyz',
     external: true,
     iconSrc: '/icons/libran.svg'
   }

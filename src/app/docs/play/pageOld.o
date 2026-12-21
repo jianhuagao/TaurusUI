@@ -130,8 +130,8 @@ const Play = () => {
       <div className="flex items-center">
         提供基础的Tailwind Playground 功能，更好体验请使用
         <Image src="/icons/link.svg" className="m-0 ml-2 dark:invert" alt="link" width={16} height={16} priority />
-        <a className="ml-2 no-underline hover:underline" href="https://play.jhub.space" target="_blank">
-          play.jhub.space
+        <a className="ml-2 no-underline hover:underline" href="https://play.989842.xyz" target="_blank">
+          play.989842.xyz
         </a>
         <span className="pl-2">或官方</span>
         <Image src="/icons/link.svg" className="m-0 ml-2 dark:invert" alt="link" width={16} height={16} priority />

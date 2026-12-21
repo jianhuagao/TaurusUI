@@ -62,7 +62,7 @@ export default memo(function Header() {
             Read Articles
           </Link>
           <a
-            href="https://play.jhub.space"
+            href="https://play.989842.xyz"
             target="_blank"
             className="rounded-md px-2 py-1 transition hover:bg-black/5 dark:hover:bg-white/10"
           >
